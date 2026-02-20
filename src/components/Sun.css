@@ -1,0 +1,94 @@
+.sun-container {
+  position: fixed;
+  top: 15%;
+  right: 8%;
+  width: 120px;
+  height: 120px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sun {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, #FFD700 0%, #FFA500 100%);
+  border-radius: 50%;
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.6), 0 0 80px rgba(255, 165, 0, 0.4);
+  animation: sunGlow 3s ease-in-out infinite;
+}
+
+@keyframes sunGlow {
+  0%, 100% {
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.6), 0 0 80px rgba(255, 165, 0, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 50px rgba(255, 215, 0, 0.8), 0 0 100px rgba(255, 165, 0, 0.6);
+  }
+}
+
+.sun-rays {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  height: 120px;
+}
+
+.ray {
+  position: absolute;
+  background: rgba(255, 215, 0, 0.3);
+  border-radius: 2px;
+  top: 50%;
+  left: 50%;
+  transform-origin: 0 0;
+}
+
+.ray-1 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(0deg) translateY(-60px);
+}
+
+.ray-2 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(45deg) translateY(-60px);
+}
+
+.ray-3 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(90deg) translateY(-60px);
+}
+
+.ray-4 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(135deg) translateY(-60px);
+}
+
+.ray-5 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(180deg) translateY(-60px);
+}
+
+.ray-6 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(225deg) translateY(-60px);
+}
+
+.ray-7 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(270deg) translateY(-60px);
+}
+
+.ray-8 {
+  width: 3px;
+  height: 25px;
+  transform: translate(-50%, -50%) rotate(315deg) translateY(-60px);
+}

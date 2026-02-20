@@ -1,0 +1,111 @@
+.clouds-container {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.cloud {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50px;
+  opacity: 0.9;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.1));
+}
+
+.cloud::before,
+.cloud::after {
+  content: '';
+  position: absolute;
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50px;
+}
+
+/* Cloud 1 - Top left, large */
+.cloud-1 {
+  width: 180px;
+  height: 55px;
+  top: 8%;
+  left: 5%;
+}
+
+.cloud-1::before {
+  width: 90px;
+  height: 90px;
+  top: -45px;
+  left: 10px;
+}
+
+.cloud-1::after {
+  width: 110px;
+  height: 110px;
+  top: -55px;
+  right: 10px;
+}
+
+/* Cloud 2 - Top right, medium */
+.cloud-2 {
+  width: 150px;
+  height: 50px;
+  top: 12%;
+  right: 15%;
+}
+
+.cloud-2::before {
+  width: 75px;
+  height: 75px;
+  top: -37px;
+  left: 15px;
+}
+
+.cloud-2::after {
+  width: 85px;
+  height: 85px;
+  top: -42px;
+  right: 20px;
+}
+
+/* Cloud 3 - Middle left, medium */
+.cloud-3 {
+  width: 140px;
+  height: 45px;
+  top: 45%;
+  left: 8%;
+}
+
+.cloud-3::before {
+  width: 70px;
+  height: 70px;
+  top: -35px;
+  left: 12px;
+}
+
+.cloud-3::after {
+  width: 80px;
+  height: 80px;
+  top: -40px;
+  right: 18px;
+}
+
+/* Cloud 4 - Bottom right, small-medium */
+.cloud-4 {
+  width: 130px;
+  height: 40px;
+  top: 65%;
+  right: 12%;
+}
+
+.cloud-4::before {
+  width: 65px;
+  height: 65px;
+  top: -32px;
+  left: 10px;
+}
+
+.cloud-4::after {
+  width: 75px;
+  height: 75px;
+  top: -37px;
+  right: 15px;
+}
